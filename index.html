@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ragini M | Investment Banking Operations & Finance</title>
+  <meta name="description" content="Portfolio of Ragini M - Operations & Finance Professional specializing in Investment Banking Operations, Trade Life Cycle, SAP FICO, and Regulatory Compliance." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --navy-dark: #101d32;
+      --navy-mid: #182945;
+      --navy-light: #23395d;
+      --accent-gold: #c8a96e;
+      --accent-blue: #3b82f6;
+      --bg-white: #ffffff;
+      --bg-offwhite: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-light: #e2e8f0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(16, 29, 50, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--accent-gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-resume-btn {
+      background-color: var(--accent-gold);
+      color: var(--navy-dark) !important;
+      padding: 0.5rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      transition: transform 0.2s ease, opacity 0.2s ease !important;
+    }
+
+    .nav-resume-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 100%);
+      color: #ffffff;
+      padding: 5rem 1.5rem;
+    }
+
+    .hero-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(200, 169, 110, 0.16);
+      color: var(--accent-gold);
+      border: 1px solid rgba(200, 169, 110, 0.35);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: #e2e8f0;
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-summary {
+      color: #cbd5e1;
+      font-size: 1rem;
+      max-width: 620px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--accent-gold);
+      color: var(--navy-dark);
+      padding: 0.85rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 0.85rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .hero-image-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-frame {
+      position: relative;
+      width: 280px;
+      height: 280px;
+      border-radius: 20px;
+      padding: 8px;
+      background: linear-gradient(135deg, var(--accent-gold), rgba(255, 255, 255, 0.15));
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    .profile-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      background-color: var(--navy-light);
+      display: block;
+    }
+
+    /* Key Metrics Strip */
+    .metrics-strip {
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+      padding: 2rem 1.5rem;
+    }
+
+    .metrics-grid {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+
+    .metric-card {
+      padding: 1rem 1.25rem;
+      border-left: 3px solid var(--navy-dark);
+      background-color: var(--bg-offwhite);
+      border-radius: 0 8px 8px 0;
+    }
+
+    .metric-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--navy-dark);
+    }
+
+    .metric-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Common Section Layout */
+    section {
+      padding: 4.5rem 1.5rem;
+    }
+
+    .section-alt {
+      background-color: var(--bg-offwhite);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 2.75rem;
+    }
+
+    .section-tag {
+      color: var(--navy-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      color: var(--navy-dark);
+      font-weight: 800;
+    }
+
+    /* Competencies Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--navy-dark);
+    }
+
+    .skill-icon {
+      width: 42px;
+      height: 42px;
+      background-color: var(--navy-dark);
+      color: var(--accent-gold);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .skill-card h3 {
+      font-size: 1.1rem;
+      color: var(--navy-dark);
+      margin-bottom: 0.85rem;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-tag {
+      background-color: var(--bg-offwhite);
+      color: var(--text-main);
+      border: 1px solid var(--border-light);
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .exp-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .exp-role {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+    }
+
+    .exp-company {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .exp-meta {
+      text-align: right;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .exp-date {
+      display: inline-block;
+      background-color: #eef2ff;
+      color: var(--navy-dark);
+      padding: 0.25rem 0.7rem;
+      border-radius: 6px;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .exp-list {
+      padding-left: 1.2rem;
+      color: var(--text-muted);
+    }
+
+    .exp-list li {
+      margin-bottom: 0.55rem;
+    }
+
+    /* Education & Certifications Split */
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .edu-item, .cert-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 1.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .edu-title {
+      font-weight: 700;
+      color: var(--navy-dark);
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .edu-org {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .edu-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--navy-dark);
+      background-color: var(--bg-offwhite);
+      border: 1px solid var(--border-light);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .cert-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .cert-icon {
+      color: var(--navy-dark);
+      font-size: 1.25rem;
+      width: 38px;
+      height: 38px;
+      background-color: #f1f5f9;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Contact & Footer */
+    .contact-banner {
+      background-color: var(--navy-dark);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 3rem 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .contact-info h2 {
+      font-size: 1.85rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-info p {
+      color: #cbd5e1;
+      max-width: 520px;
+      margin-bottom: 1.25rem;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+
+    .contact-details a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+
+    .contact-details a:hover {
+      color: var(--accent-gold);
+    }
+
+    footer {
+      background-color: #0b1424;
+      color: #94a3b8;
+      text-align: center;
+      padding: 1.75rem 1.5rem;
+      font-size: 0.85rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 860px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-summary {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-image-wrapper {
+        order: -1;
+      }
+
+      .profile-frame {
+        width: 220px;
+        height: 220px;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .two-col-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 2.25rem;
+      }
+
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .exp-meta {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">RAGINI <span>M</span></a>
+      <ul class="nav-links">
+        <li><a href="#competencies">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="assets/Ragini%20M.pdf" download="Ragini M.pdf" class="nav-resume-btn">
+            <i class="fa-solid fa-download"></i> Resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div>
+        <span class="badge">Open to Finance &amp; Investment Banking Operations Roles</span>
+        <h1>Ragini M</h1>
+        <p class="hero-subtitle">Operations &amp; Finance Professional | Ex-Amazon Associate | CIBOP Candidate</p>
+        <p class="hero-summary">
+          Detail-oriented B.Com graduate with 1.6+ years of operations experience at Amazon managing high-volume data validation under strict SOPs and sustaining 98%+ accuracy[cite: 1]. Combining hands-on reconciliation, SAP FICO, and Tally Prime skills with specialized training in Trade Life Cycle, Clearing &amp; Settlement, and KYC/AML compliance[cite: 1].
+        </p>
+        <div class="hero-actions">
+          <a href="assets/Ragini%20M.pdf" download="Ragini M.pdf" class="btn-primary">
+            <i class="fa-solid fa-file-arrow-down"></i> Download Resume (PDF)
+          </a>
+          <a href="https://www.linkedin.com/in/rmragini/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com/raginimuniraj" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="profile-frame">
+          <!-- Ensure the image in your assets folder is named profile.jpeg (or update extension to .jpg if needed) -->
+          <img src="assets/profile.jpeg" alt="Ragini M - Profile Photo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Highlights Strip -->
+  <div class="metrics-strip">
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-value">98%+</div>
+        <div class="metric-label">Sustained Operational Accuracy</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">1.6+ Yrs</div>
+        <div class="metric-label">Operations Experience at Amazon</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">CIBOP</div>
+        <div class="metric-label">Investment Banking Ops Training</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-value">7.99 CGPA</div>
+        <div class="metric-label">B.Com Graduate (Surana College)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Competencies -->
+  <section id="competencies">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Core Competencies &amp; Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-landmark"></i></div>
+          <h3>Investment Banking Operations</h3>
+          <div class="tag-list">
+            <span class="skill-tag">Trade Life Cycle</span>
+            <span class="skill-tag">Capital Markets</span>
+            <span class="skill-tag">Derivatives</span>
+            <span class="skill-tag">Clearing &amp; Settlement</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Regulatory Compliance</h3>
+          <div class="tag-list">
+            <span class="skill-tag">KYC</span>
+            <span class="skill-tag">AML</span>
+            <span class="skill-tag">CDD</span>
+            <span class="skill-tag">EDD</span>
+            <span class="skill-tag">SOP Adherence</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-calculator"></i></div>
+          <h3>ERP &amp; Financial Accounting</h3>
+          <div class="tag-list">
+            <span class="skill-tag">SAP FICO</span>
+            <span class="skill-tag">Tally Prime</span>
+            <span class="skill-tag">Bank Reconciliation</span>
+            <span class="skill-tag">Journal Entries</span>
+            <span class="skill-tag">GST Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-table"></i></div>
+          <h3>Data &amp; Operational Tools</h3>
+          <div class="tag-list">
+            <span class="skill-tag">Advanced MS Excel</span>
+            <span class="skill-tag">Data Validation</span>
+            <span class="skill-tag">KPI Scorecards</span>
+            <span class="skill-tag">Discrepancy Resolution</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Experience -->
+  <section id="experience" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career History</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Role 1 -->
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Associate (Operations)</h3>
+              <p class="exp-company">Amazon &bull; Bangalore, Karnataka</p>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-date">Mar 2025 &ndash; Sep 2026</span>
+              <div>Full-Time</div>
+            </div>
+          </div>
+          <ul class="exp-list">
+            <li>Reviewed and validated high volumes of image and video datasets while consistently sustaining over 98% quality accuracy[cite: 1].</li>
+            <li>Monitored workflow progress, daily productivity targets, and quality scorecards through internal operational dashboards[cite: 1].</li>
+            <li>Organized, updated, and maintained structured operational tracking records in Microsoft Excel[cite: 1].</li>
+            <li>Adhered strictly to Standard Operating Procedures (SOPs) to detect, investigate, and resolve data discrepancies under tight deadlines[cite: 1].</li>
+            <li>Adapted rapidly to process updates and new internal tooling to improve turnaround efficiency[cite: 1].</li>
+          </ul>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Finance &amp; Accounting Intern</h3>
+              <p class="exp-company">Xllent Corporate Services Pvt. Ltd. &bull; Bangalore, Karnataka</p>
+            </div>
+            <div class="exp-meta">
+              <span class="exp-date">Feb 2024 &ndash; Mar 2024</span>
+              <div>Internship</div>
+            </div>
+          </div>
+          <ul class="exp-list">
+            <li>Supported account reconciliation and verification of financial records to ensure ledger accuracy[cite: 1].</li>
+            <li>Recorded daily journal entries and applied GST compliance fundamentals in routine accounting workflows[cite: 1].</li>
+            <li>Maintained structured financial records and documentation using Tally Prime and MS Excel[cite: 1].</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section id="education">
+    <div class="container">
+      <div class="two-col-grid">
+        <!-- Education Column -->
+        <div>
+          <div class="section-header">
+            <span class="section-tag">Academic Background</span>
+            <h2 class="section-title">Education</h2>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-title">Certified Investment Banking Operations Professional (CIBOP)</div>
+            <div class="edu-org">Imarticus Learning, Bangalore</div>
+            <span class="edu-badge">Aug 2026 &ndash; Present</span>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-title">Bachelor of Commerce (B.Com)</div>
+            <div class="edu-org">Surana College (Autonomous), Bangalore</div>
+            <span class="edu-badge">2021 &ndash; 2024 &bull; CGPA: 7.99</span>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-title">Pre-University Course (PUC)</div>
+            <div class="edu-org">Jnana Sweekar PU College, Bangalore</div>
+            <span class="edu-badge">2019 &ndash; 2021 &bull; 75.5%</span>
+          </div>
+        </div>
+
+        <!-- Certifications Column -->
+        <div>
+          <div class="section-header">
+            <span class="section-tag">Credentials</span>
+            <h2 class="section-title">Certifications &amp; Courses</h2>
+          </div>
+
+          <div class="cert-item">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <div class="edu-title">Certified Investment Banking Operations Professional</div>
+              <div class="edu-org">Imarticus Learning</div>
+            </div>
+          </div>
+
+          <div class="cert-item">
+            <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
+            <div>
+              <div class="edu-title">SAP FICO &ndash; Financial Accounting and Controlling</div>
+              <div class="edu-org">NICT</div>
+            </div>
+          </div>
+
+          <div class="cert-item">
+            <div class="cert-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <div>
+              <div class="edu-title">Tally Prime &ndash; Accounting and GST Fundamentals</div>
+              <div class="edu-org">NICT</div>
+            </div>
+          </div>
+
+          <div class="cert-item">
+            <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div>
+              <div class="edu-title">Advanced MS Excel &ndash; Data Management, Analysis &amp; Reporting</div>
+              <div class="edu-org">NICT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Banner -->
+  <section id="contact" class="section-alt">
+    <div class="container">
+      <div class="contact-banner">
+        <div class="contact-info">
+          <h2>Let&rsquo;s Connect</h2>
+          <p>Actively seeking opportunities in Investment Banking Operations, Banking Operations, and Finance Executive roles in Bangalore.</p>
+          <div class="contact-details">
+            <span><i class="fa-solid fa-location-dot"></i> Bangalore, Karnataka</span>
+            <a href="mailto:raginimuniraj@gmail.com"><i class="fa-solid fa-envelope"></i> raginimuniraj@gmail.com</a>
+            <a href="tel:+917483194061"><i class="fa-solid fa-phone"></i> +91 7483194061</a>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="assets/Ragini%20M.pdf" download="Ragini M.pdf" class="btn-primary">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Ragini M. All rights reserved. | <a href="https://www.linkedin.com/in/rmragini/" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1;">LinkedIn</a> &bull; <a href="https://github.com/raginimuniraj" target="_blank" rel="noopener noreferrer" style="color: #cbd5e1;">GitHub</a></p>
+  </footer>
+
+</body>
+</html>
