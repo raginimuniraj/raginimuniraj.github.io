@@ -299,6 +299,24 @@
       font-weight: 800;
     }
 
+    .video-resume-frame {
+      max-width: 860px;
+      aspect-ratio: 16 / 9;
+      margin: 0 auto;
+      overflow: hidden;
+      background-color: var(--navy-dark);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+    }
+
+    .video-resume-frame iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
     /* Competencies Grid */
     .skills-grid {
       display: grid;
@@ -587,6 +605,7 @@
       <a href="#" class="logo">RAGINI <span>M</span></a>
       <ul class="nav-links">
         <li><a href="#competencies">Skills</a></li>
+        <li><a href="#video-resume">Video Resume</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -652,6 +671,25 @@
       </div>
     </div>
   </div>
+
+  <!-- Video Resume -->
+  <section id="video-resume" class="section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Video Introduction</span>
+        <h2 class="section-title">Watch My Video Resume</h2>
+      </div>
+      <div class="video-resume-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/btaVB-UK7pw?rel=0"
+          title="Ragini M's video resume"
+          loading="lazy"
+          allow="encrypted-media; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
 
   <!-- Core Competencies -->
   <section id="competencies">
